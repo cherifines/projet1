@@ -1,0 +1,91 @@
+/*remise à zero des margin et paddings par defaut*/
+*{
+    margin: 0;
+    padding: 0;
+}
+/*header*/
+header{
+    background: rgb(5, 195, 247);
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 24px;
+    margin-bottom: 50px;
+}
+/* texte centré au-dessus du formulaire */
+.contenu{
+    text-align: center;
+    margin: 0 auto 20px auto; /* collé au bloc suivant avec petit espace en bas */
+    max-width: 1000px;        /* plus large que par defaut*/
+    font-size: 18px;
+    background: rgb(248, 246, 246);
+    padding: 30px;
+}
+/* bloc d'inscrption (formulaire + image) */
+.account{
+    text-align: center;
+    margin: 0px ;
+}
+/* BLOC FORMULAIRE A GAUCHE*/
+.start{
+    display: inline-block; /* pour être a cote de l'image*/
+    vertical-align: top;
+    width: 350px;          /*largeur fixe*/
+    background: white;
+    padding: 30px;
+    text-align: left;       /* aligner le contenu du formulaire à gauche */
+    background: rgb(248, 246, 246);
+
+} 
+
+/* MARGE INTERNE DU FORMULAIRE*/
+.start form{
+    margin-top: 15px;
+
+}
+/* CHAMPS DU FORMULAIRE*/
+.start input {
+    display: block;
+    width: 90%;
+    margin: 10px 0;
+}
+/*STYLE POUR LE BOUTTON D'INSCRIPTION */
+.start input[type=button]{
+    width: 97%;
+    padding: 10px;
+    background: rgb(15, 119, 247);
+    color: white;
+    border: none;
+    margin-top: 10px;
+}
+/* PETIT IMAGE EN HAUT DU FORMULAIRE*/
+.petit{
+    width: 70px;
+    margin-bottom: 10px;
+}
+/* BLOC IMAGE A DROITE*/
+.image{
+    display: inline-block;  /* placé à côté du formulaire */
+    vertical-align: top;
+    width: 384px;          /* pour avoir la même largeur que le formulaire sans padding*/
+    height: 100%;
+}
+/* GRANDE IMAGE */
+.image img{
+    width: 100%;
+    height: 100%;
+}
+/* TEXT "Alredy have an account" CENTRÉ*/
+.login_text{
+    text-align: center;
+    margin-top: 15px;
+}
+/* FOOTER FIXÉ EN BAS DE LA PAGE*/
+footer{
+    position: fixed;
+    bottom: 0;
+    background: rgb(124, 157, 245);
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+}

@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    text-align: center;
+    background-color: blanchedalmond;
+}
+.menu {
+  background: lightblue;
+  padding: 10px;
+  text-align: center;
+}
+#navigateur{
+    display: flex;
+    min-height: 100vh;}
+#accueil {
+  background: rgb(143, 205, 143);
+  padding: 10%;
+  flex: 1;
+  text-align: center;
+}
+#f {
+  background: lightgray;
+  padding: 10px;
+  text-align: center;
+}
